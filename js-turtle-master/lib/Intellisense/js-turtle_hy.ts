@@ -1,8 +1,8 @@
 /**
- *   Կրիան շարժվում է առաջ, տրված քայլերի քանակով
+ *   A tartaruga move-se para a frente, com o número de passos indicado
  *   https://hanumanum.github.io/js-turtle/   
  *
- *   @param steps կրիայի քայլերի քանակը
+ *   @param steps o número de passos da tartaruga
  *   @return void
  */
 declare function forward(steps: number): void;
@@ -10,10 +10,10 @@ declare function forward(steps: number): void;
 
 
 /**
- *   Կրիան պտտվում է ձախ
+ *   A tartaruga roda para a esquerda
  *   https://hanumanum.github.io/js-turtle/
  *
- *   @param angle անկյունը, որով պիտի պտտվի կրիան
+ *   @param angle o ângulo para o qual a tartaruga deve rodar
  *   @return void
  */
 declare function left(angle: number): void;
@@ -21,55 +21,55 @@ declare function left(angle: number): void;
 
 
 /**
- *   Կրիան պտտվում է աջ
+ *   A tartaruga roda para a direita
  *   https://hanumanum.github.io/js-turtle/
  *
- *   @param angle անկյունը, որով պիտի պտտվի կրիան
+ *   @param angle o ângulo para o qual a tartaruga deve rodar
  *   @return void
  */
 declare function right(angle: number): void;
 
 
 /**
- *   որոշվում է գծերի հաստությունը
+ *   Define a espessura das linhas
  *   https://hanumanum.github.io/js-turtle/
  *
- *   @param thickness գծի հաստությունը
+ *   @param thickness a espessura da linha
  *   @return void
  */
 declare function width(thickness: number): void;
 
 
 /**
- *   որոշվում է գծերի գույնը
+ *   Define a cor das linhas
  *   https://hanumanum.github.io/js-turtle/
  *
- *   @param r գույնի կոդի առաջին՝ կարմիր կոմպոնենտը,
- *            կամ գույնի անունը, 
- *            կամ 16-ական կոդը, 
- *            կամ գույնի RGB արժեքներով լցված զանգված
- *   @param g գույնի կոդի երկրորդ կոմպոնենտը՝ կանաչ
- *   @param b գույնի կոդի երրորդ կոմպոնենտը՝ կապույտ
- *   @param alpha գույնի թափանցիկությունը՝ 0֊ից 1 միջակայքում
+ *   @param r o primeiro componente do código de cor (vermelho),
+ *            ou o nome da cor, 
+ *            ou o código hexadecimal, 
+ *            ou um array preenchido com os valores RGB da cor
+ *   @param g o segundo componente do código de cor (verde)
+ *   @param b o terceiro componente do código de cor (azul)
+ *   @param alpha a opacidade/transparência da cor, no intervalo de 0 a 1
  *   @return void
  */
-declare function color(r: string|number[],g?:number, b?:number, alpha?:number): void;
+declare function color(r: string|number[], g?: number, b?: number, alpha?: number): void;
 
 
 
 /**
- *   փոխում է կրիայի դիրքը ըստ կորդինատների, գիծ չի գծում
+ *   Altera a posição da tartaruga de acordo com as coordenadas, sem desenhar linha
  *   https://hanumanum.github.io/js-turtle/
  *
- *   @param x x կորդինատը 
- *   @param y կորդինատը
+ *   @param x a coordenada x 
+ *   @param y a coordenada y
  *   @return void
  */
-declare function goto(x:number, y:number): void;
+declare function goto(x: number, y: number): void;
 
 
 /**
- *   բարձրացնում է գրիչը, դրանից հետո արված forward()-ները կտեղափոխեն կրիան, սակայն գծեր չեն գրծի
+ *   Levanta o lápis; os comandos forward() executados depois disso moverão a tartaruga, mas não desenharão linhas
  *   https://hanumanum.github.io/js-turtle/
  *
  *   @return void
@@ -78,7 +78,7 @@ declare function penup(): void;
 
 
 /**
- *   իջեցնում է գրիչը
+ *   Baixa o lápis
  *   https://hanumanum.github.io/js-turtle/
  *
  *   @return void
@@ -88,7 +88,7 @@ declare function pendown(): void;
 
 
 /**
- *   մաքրում է կտավը
+ *   Limpa a tela/tela de desenho
  *   https://hanumanum.github.io/js-turtle/
  *
  *   @return void
@@ -98,19 +98,20 @@ declare function clear(): void;
 
 
 /**
- *   կտավի վրա գծում է կորդինատական համակարգ, նշաված քայլով
+ *   Desenha um sistema de coordenadas na tela, com o intervalo indicado
  *   https://hanumanum.github.io/js-turtle/
  *
- *   @param step կորդինատային համակարգի «քայլը»
+ *   @param step o "passo" ou intervalo do sistema de coordenadas
  *   @return void
  */
-declare function showGrid(step:number): void;
+declare function showGrid(step: number): void;
 
 
 /**
- *   ընտրում է պատահական գույն
+ *   Escolhe uma cor aleatória
  *   https://hanumanum.github.io/js-turtle/
  *
  *   @return void
  */
 declare function randomColor_h(): void;
+    

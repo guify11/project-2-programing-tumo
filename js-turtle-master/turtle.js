@@ -10,7 +10,7 @@ clear()
 penup() 	       
 pendown() 	       
 reset() 	       
-angle(angle)	   
+	   
 width(width)       
 
 color(r,g,b)
@@ -18,22 +18,85 @@ color([r,g,b])
 color("red")
 color("#ff0000")
 */
+function limpar(){
+    goto(0,0)
+    clear()
+    angle(0)
+    
+}
 
+pendown()
 
-showGrid(50); 
-setSpeed(200);
+function quadrado(limparv){
+    if (limparv == false){
+        forward(100)
+        right(90)
+        forward(100)
+        right(90)
+        forward(100)
+        right(90)
+        forward(100)
+        right(90) 
+    }
+    else{
+        limpar()
+        forward(100)
+        right(90)
+        forward(100)
+        right(90)
+        forward(100)
+        right(90)
+        forward(100)
+        right(90) 
+    }
+    
+    
+}
 
-width(5);
-color("blue");
-forward(120);
+function triangolo(limparv){
+    if (limparv == false){
+        right(30)
+        forward(100)
+        right(120)
+        forward(100)
+        right(120)
+        forward(100)
+    }
+    else{
+        limpar()
+        forward(100)
+        right(120)
+        forward(100)
+        right(120)
+        forward(100)
+        right(120)
+    }
 
-width(1);
-left(65);
-color("red");
-forward(150);
+    
+    
+}
 
-goto(184,-208);
-width(2);
-right(100);
-color("green");
-forward(150);
+function casas(limparv){
+    if (limparv == false){
+        quadrado(false)
+        goto(0, 100)
+        triangolo(false)
+    }
+    else{
+        limpar()
+        quadrado(false)
+        goto(0, 100)
+        triangolo(false)
+    }
+    
+}
+
+function moinho(){
+    limpar()
+    casas(false)
+    casas(false)
+    casas(false)
+    casas(false)
+    casas(false)
+}
+
