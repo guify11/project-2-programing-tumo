@@ -65,7 +65,7 @@ declare function color(r: string|number[], g?: number, b?: number, alpha?: numbe
  *   @param y a coordenada y
  *   @return void
  */
-declare function goto(x: number, y: number): void;
+declare function ir(x: number, y: number): void;
 
 
 /**
@@ -114,4 +114,3 @@ declare function showGrid(step: number): void;
  *   @return void
  */
 declare function randomColor_h(): void;
-    

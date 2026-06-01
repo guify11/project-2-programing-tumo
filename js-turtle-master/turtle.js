@@ -5,7 +5,7 @@ showGrid(20);
 forward(distance)  
 right(angle)       
 left(angle) 	   
-goto(x,y) 	       
+ir(x,y) 	       
 clear() 	       
 penup() 	       
 pendown() 	       
@@ -18,13 +18,26 @@ color([r,g,b])
 color("red")
 color("#ff0000")
 */
+
+var localizasaoX = 0
+var localizasaoY = 0
+
+function aleatorio(min, max){
+    return Math.floor(Math.random() * (max-min +1)) + min;
+}
+
+function ir(x, y){
+    localizasaoY = y
+    localizasaoX = x
+    goto(x, y)
+}
+
 function limpar(){
-    goto(0,0)
+    ir(0,0)
     clear()
     angle(0)
     
 }
-
 pendown()
 
 function quadrado(limparv){
@@ -79,17 +92,18 @@ function triangolo(limparv){
 function casas(limparv){
     if (limparv == false){
         quadrado(false)
-        goto(0, 100)
+        ir(0, 100)
         triangolo(false)
     }
     else{
         limpar()
         quadrado(false)
-        goto(0, 100)
+        ir(0, 100)
         triangolo(false)
     }
     
 }
+
 
 function moinho(){
     limpar()
@@ -99,4 +113,3 @@ function moinho(){
     casas(false)
     casas(false)
 }
-
